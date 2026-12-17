@@ -7,6 +7,8 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/Digital-learning-platform-for-rural-government-schools/',
+
     plugins: [
       react(),
       tailwindcss(),
