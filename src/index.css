@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #FAF8F2;
+    --surface-white: #FFFFFF;
+    --surface-soft: #F0F6F1;
+    --border-sage: #DCE7DF;
+    --forest-900: #14532D;
+    --forest-800: #166534;
+    --forest-700: #15803D;
+    --soft-green: #DCFCE7;
+    --ink-900: #17231C;
+    --ink-600: #475A4E;
+  }
+
+  html {
+    background-color: var(--bg-cream);
+    color: var(--ink-900);
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Bricolage Grotesque', 'Noto Sans Kannada', system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-kannada {
+    font-family: 'Noto Sans Kannada', 'Plus Jakarta Sans', system-ui, sans-serif;
+    line-height: 1.75;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom thin scrollbars for study reader */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F0F6F1;
+}
+::-webkit-scrollbar-thumb {
+  background: #B8CEBF;
+  border-radius: 3px;
+}

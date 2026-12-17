@@ -1,0 +1,6 @@
+{
+  "name": "GramLearn",
+  "description": "Learn. Practise. Improve. Offline Karnataka State Board study companion for Classes 8, 9, and 10 in English and Kannada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
